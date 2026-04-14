@@ -1,0 +1,59 @@
+/* --- VIVAH MILAN CUSTOM CSS --- */
+
+/* 1. Hide the admin bar for everyone by default */
+#wpadminbar { 
+    display: none !important; 
+}
+html { 
+    margin-top: 0 !important; 
+}
+
+/* Show the admin bar ONLY for logged-in administrators */
+body.logged-in.admin-bar #wpadminbar {
+    display: block !important;
+}
+body.logged-in.admin-bar {
+    margin-top: 32px !important; 
+}
+
+/* 2. Style the Checkout Group Heading (More Information) */
+.pmpro_checkout-fields h3 {
+    font-size: 22px !important;
+    color: #72202F !important; 
+    margin-top: 25px !important;
+    margin-bottom: 15px !important;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 10px;
+}
+
+/* 3. Style the Inputs, Selects, and Textareas */
+.pmpro_checkout-fields input[type="text"], 
+.pmpro_checkout-fields input[type="number"], 
+.pmpro_checkout-fields select, 
+.pmpro_checkout-fields textarea {
+    border-radius: 8px !important;
+    border: 1px solid #e0e0e0 !important;
+    padding: 12px !important;
+    background-color: #fafafa !important;
+    width: 100% !important;
+    font-family: inherit;
+}
+
+/* 4. Style the File Upload Button (Profile Photo) */
+.pmpro_checkout-fields input[type="file"] {
+    padding: 10px 0 !important;
+    color: #555;
+}
+
+/* 5. Style Field Labels */
+.pmpro_checkout-fields label {
+    font-weight: 600 !important;
+    display: block !important;
+    margin-bottom: 8px !important;
+    color: #333 !important;
+}
+
+/* 6. Add Spacing between fields */
+.pmpro_checkout-field {
+    margin-bottom: 20px !important;
+}
